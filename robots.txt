@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brasilia-canals.vercel.app/sitemap.xml
